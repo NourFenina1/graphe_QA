@@ -1,0 +1,298 @@
+entite,communaute,degre_pondere
+windows,3,1550
+http,1,1088
+privilege escalation,3,683
+persistence,3,492
+xss,1,436
+buffer overflow,11,414
+rop,11,380
+phishing,1,308
+lateral movement,10,272
+powershell,3,263
+linux,3,258
+kerberos,10,248
+mitre att&ck,6,209
+use-after-free,11,200
+dns,1,184
+tls,1,178
+javascript,1,173
+sql injection,1,162
+php,1,161
+microsoft,3,152
+mimikatz,10,150
+memory corruption,11,146
+pass-the-hash,10,130
+active directory,10,122
+ntlm,10,114
+kernel,3,112
+dep,11,100
+aslr,11,98
+golden ticket,10,97
+ssl,1,91
+csrf,1,89
+oauth,16,88
+xxe,1,86
+rootkits,3,75
+xml,1,75
+smb,10,73
+volatility,3,73
+chrome,0,72
+man-in-the-middle,1,70
+process injection,3,68
+dll hijacking,3,68
+ida pro,9,68
+android,3,67
+ransomware,3,66
+browser,1,62
+ids,1,62
+macos,3,61
+credential dumping,10,57
+wmi,3,56
+heap spraying,11,55
+tcp,1,53
+ios,3,52
+cors,1,51
+social engineering,1,50
+ssrf,1,50
+web applications,1,48
+wafs,1,47
+reflected xss,1,45
+jwt,16,44
+burp suite,1,44
+code injection,3,44
+waf,1,44
+apache,1,44
+csp,1,43
+reflective dll injection,3,43
+rce,1,43
+remote code execution,1,42
+rop chain,11,40
+web application firewalls,1,40
+dom-based xss,1,40
+stored xss,1,40
+java,1,39
+browsers,1,37
+injection,1,36
+ddos,5,36
+owasp,1,35
+kerberoasting,10,34
+insecure deserialization,1,32
+lfi,1,32
+openid connect,16,31
+web application,1,31
+rest,1,30
+owasp zap,1,30
+graphql,1,30
+silver tickets,10,29
+session hijacking,1,29
+process hollowing,3,29
+inter-process communication,3,28
+cfg,11,28
+jwts,16,26
+dll injection,3,25
+firefox,0,25
+information disclosure,5,25
+zero-day,3,25
+rdp,10,24
+integer overflows,11,24
+windbg,3,24
+json,1,23
+ghidra,9,23
+rootkit,3,23
+linux kernel,3,22
+ssh,3,22
+antivirus software,3,21
+ipc,11,21
+udp,1,21
+spoofing,5,21
+heap spray,11,21
+arp,1,20
+firewalls,1,20
+repudiation,5,20
+silver ticket,10,20
+format string,11,20
+tampering,5,20
+control flow guard,11,19
+fuzzing,11,18
+rop chains,11,18
+web application firewall,1,18
+xml parser,1,17
+windows api,3,17
+fileless malware,3,17
+powershell scripts,3,17
+idor,1,16
+psexec,3,16
+ble,1,16
+dom xss,1,16
+createremotethread,3,16
+mysql,1,16
+edr solutions,3,16
+windows 10,3,16
+stuxnet,3,15
+authorization server,16,15
+program,11,15
+http/2,1,15
+security software,3,15
+apis,3,15
+return oriented programming,11,15
+doh,1,14
+malicious dll,3,14
+integer overflow,11,14
+clickjacking,1,14
+postgresql,1,14
+dnssec,1,14
+uaf,11,14
+arp spoofing,1,13
+internet explorer,3,13
+spectre,2,13
+kerberos protocol,10,13
+speculative execution,2,13
+hpp,1,13
+radare2,9,13
+metasploit,3,12
+meltdown,2,12
+smep,11,12
+oidc,16,12
+dns tunneling,1,12
+brute force,0,12
+wireshark,1,12
+rsa,8,12
+ssti,12,12
+yara,3,12
+nginx,1,12
+dictionary,0,12
+amsi,3,12
+equation group,3,11
+windows apis,3,11
+cross-origin resource sharing,1,11
+addresssanitizer,11,11
+client application,16,11
+api,3,11
+pass-the-ticket,10,11
+race conditions,3,11
+banking trojans,15,10
+exploitation for privilege escalation,6,10
+tls 1.3,1,10
+token impersonation,3,10
+reverse engineering,9,10
+rs256,16,10
+applocker,3,10
+t1098,6,10
+rpc,3,10
+postmessage,1,10
+techniques,3,10
+jump-oriented programming,11,9
+rop gadgets,11,9
+nist csf,6,9
+overflow,11,8
+ftp,1,8
+sysmon,3,8
+com,3,8
+security tools,3,8
+rekall,3,8
+static analysis,14,7
+dynamic analysis,14,7
+ck framework,6,7
+insecure direct object references,1,7
+spear phishing,1,7
+watering hole,1,7
+social engineering tactics,1,7
+glibc,11,7
+httponly,1,7
+impersonation,3,7
+selinux,3,7
+stack pivoting,11,7
+process explorer,3,7
+etw,3,7
+win32 apis,3,7
+web browsers,11,7
+aes,8,7
+process doppelgänging,3,7
+quic,1,7
+cache poisoning,1,7
+jinja2,12,7
+bits,3,6
+exploit,11,6
+jop,11,6
+automated scanning tools,1,6
+brute-force,0,6
+content security policy,1,6
+url,1,6
+pickle,1,6
+brop,11,6
+apparmor,3,6
+ipv6,13,6
+wpa3,7,6
+type confusion,11,6
+oracle,1,6
+misconfigurations,3,6
+shellcode,11,6
+static analysis tools,11,6
+bluetooth low energy,1,6
+procmon,3,6
+http/1.1,1,6
+phishing emails,1,6
+ipv4,13,6
+wpa2,7,6
+patchguard,3,6
+credential stuffing,1,6
+t1055,3,6
+heaven’s gate,3,6
+server-side template injection,12,5
+t1059,3,5
+wasm,4,5
+exploits,11,5
+rop-based,11,5
+double-free,11,5
+xpc,3,5
+webassembly,4,5
+ck,6,5
+side-channel,8,5
+json web token,16,5
+web cache poisoning,1,5
+t1078,6,5
+malicious software,3,5
+botnet,5,5
+penetration testing,3,5
+get,1,5
+post,1,5
+direct kernel object manipulation,3,5
+unified extensible firmware interface,3,5
+pkce,16,5
+ldap,10,5
+redis,1,5
+xml parsers,1,5
+race condition,3,5
+dns rebinding,1,5
+input validation,1,5
+eternalblue,3,5
+windows defender,3,5
+vmware,3,5
+emotet,3,5
+usb,17,5
+banking trojan,15,5
+badusb,17,5
+atombombing,3,5
+apc injection,3,5
+metasploit framework,3,5
+appinit_dlls,3,5
+driver,3,5
+security products,3,5
+exception,3,5
+edge,0,5
+exploitation,6,5
+kernel-level,3,5
+ropgadget,11,5
+bluetooth,1,5
+python,1,5
+safari,0,5
+process monitor,3,5
+script,1,5
+windows loader,3,5
+code signing,3,5
+binder,3,5
+heap overflow,11,5
+return-to-libc,11,5
+stride,5,5
+smap,11,5
+dirty cow,3,5
